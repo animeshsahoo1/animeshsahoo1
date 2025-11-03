@@ -20,7 +20,7 @@
 
 ### 🧠 About Me
 
-- 🎓 Sophomore at IIT (ISM) Dhanbad  
+- 🎓 
 - 💻 I love building full-stack web applications  
 - 🔭 Currently working on: `your-project-name-here`  
 - 🌱 Currently learning: `Python`, `SQL`, `Drizzle`  
