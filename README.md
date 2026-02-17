@@ -22,7 +22,7 @@
 
 - 🎓 Sophomore at IIT(ISM) Dhanbad
 - 💻 I love building full-stack web applications  
-- 🔭 Currently working on: `your-project-name-here`  
+- 🔭 Currently working on: `Language Server Protocol`  
 - 🌱 Currently learning: `AWS`, `SQL`, `Graphs`  
 - 📫 How to reach me: [animeshsahoo159@gmail.com](mailto:animeshsahoo159@gmail.com)  
 - ⚡ Fun fact: I still debug with `console.log` 😄  
