@@ -20,7 +20,7 @@
 
 ### 🧠 About Me
 
-- 🎓 Sophomore at IIT(ISM) Dhanbad
+- 🎓 Pre Final at IIT(ISM) Dhanbad
 - 💻 I love building full-stack web applications  
 - 🔭 Currently working on: `Language Server Protocol`  
 - 🌱 Currently learning: `AWS`, `SQL`, `Graphs`  
